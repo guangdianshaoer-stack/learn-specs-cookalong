@@ -1,0 +1,10 @@
+{
+  "name": "Butter Toast & Fried Egg",
+  "steps": [
+    { "title": "Melt butter in the pan", "seconds": 60 },
+    { "title": "Toast the bread, both sides", "seconds": 120 },
+    { "title": "Crack the egg into the pan", "seconds": 30 },
+    { "title": "Fry until the white sets", "seconds": 180 },
+    { "title": "Plate, salt, and eat", "seconds": 0 }
+  ]
+}

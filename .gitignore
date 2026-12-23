@@ -1,0 +1,4 @@
+Cache/
+Library/
+*.log
+.DS_Store
